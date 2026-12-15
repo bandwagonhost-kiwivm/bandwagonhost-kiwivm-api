@@ -1,0 +1,9 @@
+运行状态：running（开机）
+套餐：kvmv2-20g，内存 1 GB，硬盘 20 GB（已用 1.7 GB）
+系统：almalinux-9-x86_64
+机房：USCA_2 · US: Los Angeles, California (DC2 AO)
+本月流量：已用 1.45 GB / 共 1000 GB（下次重置 XXXX-XX-XX，示例里隐去）
+负载：0.00 0.00 0.00
+可用内存：898 MB
+IP 数量：IPv4 1 个，IPv6 1 个（地址不显示）
+暂停/违规：否 / 否

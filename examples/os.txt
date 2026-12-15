@@ -1,0 +1,18 @@
+现在的系统：almalinux-9-x86_64
+可以重装：16 个：
+    almalinux-10-x86_64
+    almalinux-8-x86_64
+    almalinux-9-x86_64
+    centos-7-x86_64
+    centos-7-x86_64-bbr
+    debian-11-x86_64
+    debian-12-x86_64
+    debian-13-x86_64
+    rocky-8-x86_64
+    rocky-9-x86_64
+    ubuntu-16.04-x86_64
+    ubuntu-18.04-x86_64
+    ubuntu-20.04-x86_64
+    ubuntu-22.04-x86_64
+    ubuntu-24.04-x86_64
+    ubuntu-26.04-x86_64

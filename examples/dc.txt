@@ -1,0 +1,7 @@
+现在的机房：USCA_2 · US: Los Angeles, California (DC2 AO)
+可以迁移去：5 个（迁移后 IPv4 会变，迁移计入当月流量）：
+    USCA_8    US: Los Angeles, California (DC8 ZNET)（流量倍数 1）
+    USCA_FMT  US: Fremont, California（流量倍数 1）
+    USNY_6    US: New York (Coresite NY1)（流量倍数 1）
+    CABC_1    CA: British Columbia, Vancouver (AMD-F+NVMe)（流量倍数 1）
+    EUNL_2    EU: Amsterdam, Netherlands DC2 (AMD)（流量倍数 1）
